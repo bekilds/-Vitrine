@@ -1,0 +1,126 @@
+:root {
+  --primary: #1a1a1a;
+  --accent: #d4fce8;
+  --text-muted: #6b7280;
+  --bg-site: #f9fafb;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 10px 25px -5px rgba(0,0,0,0.1);
+}
+
+.main {
+  background-color: var(--bg-site);
+  min-height: 100vh;
+  padding: 60px 20px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.subtitle {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.75rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.tituloMain {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin: 10px 0;
+  font-weight: 800;
+}
+
+.linha {
+  width: 50px;
+  height: 4px;
+  background: var(--primary);
+  margin: 0 auto;
+}
+
+.grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: 0.4s;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: var(--shadow-md);
+}
+
+.imageWrapper {
+  position: relative;
+  height: 220px;
+  background: #dac4f7;
+}
+
+.foto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.category {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgb(238, 166, 238);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+}
+
+.info {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.produtoNome {
+  font-weight: 700;
+}
+
+.descricao {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.footerCard {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.botao {
+  background: rgb(181, 117, 206);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.loaderContainer {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
